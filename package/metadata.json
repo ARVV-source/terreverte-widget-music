@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "arvv.widget.music",
+        "Name": "ARVV Music Widget",
+        "Name[es]": "ARVV Widget Música",
+        "Description": "What is playing, with controls",
+        "Description[es]": "Lo que está sonando, con controles",
+        "Icon": "applications-multimedia",
+        "Category": "Multimedia",
+        "License": "GPL-3.0-or-later",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
