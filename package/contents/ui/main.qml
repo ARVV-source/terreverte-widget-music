@@ -3,7 +3,6 @@
 // Cover art, song and controls for what is playing (MPRIS).
 // Hidden when nothing plays. No polling: the player signals each change.
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.components as PC
@@ -52,28 +51,16 @@ PlasmoidItem {
                     opacity: 0.6
                     visible: cover.status !== Image.Ready
                 }
-                Image {
+                Kirigami.ShadowedImage { // rounded corners in one pass, no offscreen layers
                     id: cover
                     anchors.fill: parent
+                    radius: placeholder.radius
+                    color: "transparent"
                     source: root.hasTrack ? root.player.artUrl : ""
-                    sourceSize: Qt.size(256, 256)
+                    sourceSize: Qt.size(Math.ceil(width * Screen.devicePixelRatio), Math.ceil(height * Screen.devicePixelRatio))
                     fillMode: Image.PreserveAspectCrop
                     asynchronous: true
                     visible: status === Image.Ready
-                    layer.enabled: visible
-                    layer.effect: MultiEffect { // rounded corners
-                        maskEnabled: true
-                        maskSource: coverMask
-                        maskThresholdMin: 0.5
-                        maskSpreadAtMin: 1
-                    }
-                }
-                Rectangle {
-                    id: coverMask
-                    anchors.fill: parent
-                    radius: placeholder.radius
-                    visible: false
-                    layer.enabled: true
                 }
             }
 
