@@ -3,5 +3,5 @@
 # Removes the widget from the desktop and uninstalls it.
 set -euo pipefail
 qdbus-qt6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript \
-  'desktops().forEach(d => d.widgets("arvv.widget.music").forEach(w => w.remove()));'
-kpackagetool6 -t Plasma/Applet -r arvv.widget.music
+  'desktops().forEach(d => d.widgets("terreverte.widget.music").forEach(w => w.remove()));'
+kpackagetool6 -t Plasma/Applet -r terreverte.widget.music

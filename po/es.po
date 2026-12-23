@@ -1,8 +1,8 @@
-# Spanish translation of ARVV Music Widget.
+# Spanish translation of Terreverte Music Widget.
 # SPDX-License-Identifier: GPL-3.0-or-later
 msgid ""
 msgstr ""
-"Project-Id-Version: plasma_applet_arvv.widget.music\n"
+"Project-Id-Version: plasma_applet_terreverte.widget.music\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"

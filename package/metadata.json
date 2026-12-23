@@ -1,9 +1,9 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Id": "arvv.widget.music",
-        "Name": "ARVV Music Widget",
-        "Name[es]": "ARVV Widget Música",
+        "Id": "terreverte.widget.music",
+        "Name": "Terreverte Music Widget",
+        "Name[es]": "Terreverte Widget Música",
         "Description": "What is playing, with controls",
         "Description[es]": "Lo que está sonando, con controles",
         "Icon": "applications-multimedia",

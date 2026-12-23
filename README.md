@@ -1,4 +1,4 @@
-# ARVV Music Widget
+# Terreverte Music Widget
 
 Cover art, song and controls for the KDE Plasma 6 desktop. It works with any MPRIS-compatible player (Encore, browsers, Spotify, VLC). It disappears when nothing is playing and uses the system colors.
 
